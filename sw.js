@@ -90,7 +90,7 @@ define(['./workbox-afac4cd2'], (function (workbox) { 'use strict';
     "revision": "af3414567f0cd68004cafa2aae9def56"
   }, {
     "url": "index.html",
-    "revision": "d03ccaf4db6630a3bee8574a56692715"
+    "revision": "cfaa0923ae85e557886a5236a9aa8a23"
   }, {
     "url": "icon.svg",
     "revision": "61b2e6cf05f873e38f9090f3fc95f964"
@@ -110,10 +110,10 @@ define(['./workbox-afac4cd2'], (function (workbox) { 'use strict';
     "url": "assets/rxbench_title_backdrop_1795874596771-DnPzv0lk.jpg",
     "revision": null
   }, {
-    "url": "assets/index-CTnmvfw0.js",
+    "url": "assets/index-D4oNFy1C.css",
     "revision": null
   }, {
-    "url": "assets/index-CPKpA1EV.css",
+    "url": "assets/index-BALMUNnd.js",
     "revision": null
   }, {
     "url": "apple-touch-icon.png",
