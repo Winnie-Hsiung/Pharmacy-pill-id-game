@@ -8,7 +8,7 @@ Practice identifying **500 real FDA medications** across **56 clinical drug clas
 
 Open the live webpage to play immediately on any phone, tablet, or computer—no account or download required:
 
-- **Live Webpage:** `https://<YOUR_GITHUB_USERNAME>.github.io/<YOUR_REPO_NAME>/`
+- **Live Webpage:** [Pharmacy Pill ID Game](https://Winnie-Hsiung.github.io/Pharmacy-pill-id-game/) (https://Winnie-Hsiung.github.io/Pharmacy-pill-id-game/)
 
 > **Tip:** All scores, streaks, and drug-class accuracy stats are saved privately in your browser on your device.
 
@@ -33,23 +33,7 @@ RxBench is an installable Progressive Web App (PWA). Once installed, it launches
 1. Open the RxBench webpage in your browser.
 2. Click **Install App** in the game's top bar, or click the **Install** icon on the right side of the browser's address bar.
 
----
 
-## Deploy This Package to GitHub Pages (No Coding Required)
-
-This folder is a **user-only static package**—it needs no Node.js, no build tools, and no API keys.
-
-1. Create a new public repository on [GitHub](https://github.com/new) (for example, `rxbench`).
-2. Upload **all files in this folder** to the root of your repository (via GitHub's **Add file → Upload files**, or via `git push`).
-   - Make sure `index.html`, `.nojekyll`, `manifest.webmanifest`, `sw.js`, and the `assets/` folder are at the top level of the `main` branch.
-3. In your GitHub repository, open **Settings → Pages**.
-4. Under **Build and deployment**:
-   - **Source:** `Deploy from a branch`
-   - **Branch:** `main` and folder `/ (root)`
-   - Click **Save**.
-5. After ~1 minute, GitHub shows your live URL:
-   `https://<YOUR_GITHUB_USERNAME>.github.io/<YOUR_REPO_NAME>/`
-   Update the **Live Webpage** link at the top of this README so visitors can click straight through to play or install.
 
 ---
 
@@ -65,5 +49,5 @@ This folder is a **user-only static package**—it needs no Node.js, no build to
 
 ## Privacy & Attribution
 
-- **Privacy:** Zero accounts, zero ads, zero tracking. Study history stays locally in your browser (`localStorage`). See [PRIVACY_POLICY.md](./PRIVACY_POLICY.md).
+- **Privacy:** See [PRIVACY_POLICY.md](./PRIVACY_POLICY.md).
 - **Photo Source:** U.S. National Library of Medicine (NIH) Lister Hill National Center for Biomedical Communications (C3PI / RxIMAGE public domain dataset).
