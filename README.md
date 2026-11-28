@@ -47,7 +47,7 @@ RxBench is an installable Progressive Web App (PWA). Once installed, it launches
 - **Relevant information from NLM Support Center**: [Drugs.com Pill Identifier](https://www.drugs.com/pill_identification.html) & [FDA Center for Drug Evaluation & Research (CDER)](https://www.fda.gov/AboutFDA/CentersOffices/OfficeofMedicalProductsandTobacco/CDER/ucm082695.htm)
 
     "Drugs.com Pill Identifier can help you match the imprint, size, shape, or color and lead you to the detailed description in a drug database derived from Micromedex, Cerner Multum, Wolters Kluwer, and others.
-    FDA Center for Drug Evaluation & Research (CDER) Division of Drug Information (DDI) staff can identify drugs for you based on physical appearance (color, shape, size, etc.) and markings. E-mail DDI your drug description."
+    FDA Center for Drug Evaluation & Research (CDER) Division of Drug Information (DDI) staff can identify drugs for you based on physical appearance (color, shape, size, etc.) and markings. E-mail DDI your drug description.(NIH, 2026)"
 ---
 
 ## Privacy & Attribution
