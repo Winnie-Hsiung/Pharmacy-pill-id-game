@@ -52,5 +52,7 @@ RxBench is an installable Progressive Web App (PWA). Once installed, it launches
 
 ## Privacy & Attribution
 
+- Created by **Shih-Yi Winnie Hsiung**. 
 - **Privacy:** See [PRIVACY_POLICY.md](./PRIVACY_POLICY.md).
 - **Photo Source:** U.S. National Library of Medicine (NIH) Lister Hill National Center for Biomedical Communications (C3PI / RxIMAGE public domain dataset).
+- Copyright (c) 2026 Shih-Yi Winnie Hsiung. Released under the [MIT License](LICENSE).
