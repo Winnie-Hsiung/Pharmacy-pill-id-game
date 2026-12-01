@@ -14,6 +14,15 @@ Open the live webpage to play immediately on any phone, tablet, or computer—no
 
 ---
 
+<img width="1731" height="1267" alt="UI_User interface" src="https://github.com/Winnie-Hsiung/Pharmacy-pill-id-game/main/assets/UI_User_interface.png)" />
+User interface
+
+---
+
+
+
+---
+
 ## Install as an App (Phone or Computer)
 
 RxBench is an installable Progressive Web App (PWA). Once installed, it launches full-screen like a native app and works offline for previously viewed medications.
