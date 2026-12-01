@@ -9,6 +9,7 @@ Practice identifying **500 real FDA medications** across **56 clinical drug clas
 Open the live webpage to play immediately on any phone, tablet, or computer—no account or download required:
 
 - **Live Webpage:** [Pharmacy Pill ID Game](https://Winnie-Hsiung.github.io/Pharmacy-pill-id-game/) (https://Winnie-Hsiung.github.io/Pharmacy-pill-id-game/)
+- **Live Webpage 2:** [Pharmacy Pill ID Game](https://rxbenc-pharmac-pil-i-hs.ai.studio) (https://rxbenc-pharmac-pil-i-hs.ai.studio)
 
 > **Tip:** All scores, streaks, and drug-class accuracy stats are saved privately in your browser on your device.
 
