@@ -14,7 +14,7 @@ Open the live webpage to play immediately on any phone, tablet, or computer—no
 
 ---
 
-<img width="1731" height="1267" alt="UI_User interface" src="https://github.com/Winnie-Hsiung/Pharmacy-pill-id-game/main/assets/UI_User_interface.png">
+<img width="1731" height="1267" alt="UI_User interface" src="https://github.com/Winnie-Hsiung/Pharmacy-pill-id-game/main/assets/UI_User interface.png">
 User interface
 
 ---
