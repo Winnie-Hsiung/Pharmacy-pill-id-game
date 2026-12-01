@@ -14,7 +14,7 @@ Open the live webpage to play immediately on any phone, tablet, or computer—no
 
 ---
 
-<img width="1731" height="1267" alt="UI_User interface" src="https://github.com/user-attachments/assets/a97986fb-cdd4-430f-b53b-d1840b1353e5" />
+<img width="1731" height="1200" alt="UI_User interface" src="https://github.com/user-attachments/assets/a97986fb-cdd4-430f-b53b-d1840b1353e5" />
 
 User interface
 
