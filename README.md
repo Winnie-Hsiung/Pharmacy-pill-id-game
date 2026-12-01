@@ -20,17 +20,17 @@ User interface
 
 ---
 
-<img width="1731" height="1268" alt="UI_Test screen" src="https://github.com/user-attachments/assets/58a2221e-1768-4a23-89bf-2aca9d0f52ce" />
+<img width="1731" height="1200" alt="UI_Test screen" src="https://github.com/user-attachments/assets/58a2221e-1768-4a23-89bf-2aca9d0f52ce" />
 Test screen
 
 ---
 
-<img width="1734" height="1268" alt="UI_Formulary_atlas" src="https://github.com/user-attachments/assets/f266b53e-4dbf-4edf-9137-08730e106ebf" />
+<img width="1734" height="1200" alt="UI_Formulary_atlas" src="https://github.com/user-attachments/assets/f266b53e-4dbf-4edf-9137-08730e106ebf" />
 Formulary atlas
 
 ---
 
-<img width="1735" height="1270" alt="UI_Performance" src="https://github.com/user-attachments/assets/5b9e43d5-8f22-4ac4-9507-352cf3daddc6" />
+<img width="1735" height="1200" alt="UI_Performance" src="https://github.com/user-attachments/assets/5b9e43d5-8f22-4ac4-9507-352cf3daddc6" />
 Performance
 
 ---
