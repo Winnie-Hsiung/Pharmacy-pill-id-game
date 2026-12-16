@@ -1,5 +1,7 @@
 # RxBench — Pharmacy Pill ID & Study Game
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25276185.svg)](https://doi.org/10.5281/zenodo.25276185)
+
 Practice identifying **500 real FDA medications** across **56 clinical drug classes** using official NIH National Library of Medicine studio macro photographs. Track your accuracy by drug class and automatically reinforce medications you miss.
 
 ---
