@@ -1,0 +1,23 @@
+{
+  "title": "RxBench: Pharmacy Pill ID and Study Game (PWA)",
+  "upload_type": "software",
+  "description": "Installable Progressive Web App (PWA) for pharmacy exam preparation covering 500 FDA medications across 56 clinical drug classes using official NIH National Library of Medicine (C3PI/RxIMAGE) dual-side macro photographs. Features a 2.1x magnification loupe, two-stage clinical recall (drug name and primary clinical function), adaptive spaced repetition, a 56-class performance dashboard, and a searchable 500-drug formulary atlas with mechanisms of action and exam pearls.",
+  "creators": [
+    {
+      "name": "Hsiung, Shih-Yi",
+      "affiliation": "Glycan and Life Systems Integration Center (GaLSIC), Soka University, Tokyo, Japan",
+      "orcid": "0000-0003-0363-5987"
+    }
+  ],
+  "keywords": [
+    "pharmacy education",
+    "pill identification",
+    "Progressive Web App",
+    "FDA medications",
+    "spaced repetition",
+    "pharmacology",
+    "exam preparation"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}
